@@ -1,0 +1,10 @@
+# Segurança
+
+- O ZIP recebido continha credenciais de MongoDB, Redis e Discord em código. Foram removidas da versão entregue. Considere-as comprometidas e solicite ao proprietário original rotação/revogação; não tente utilizá-las. Configure segredos novos, privados e com privilégios mínimos.
+- UUIDs protegidos da configuração antiga foram retirados; agora a lista é vazia até ser definida pelo administrador. Discord só inicia quando token e ID do servidor são definidos; webhook de punições é opcional.
+- Senhas novas são protegidas por PBKDF2-HMAC-SHA256, 600 mil iterações, salt aleatório e comparação em tempo constante. Novas senhas: 8–128 caracteres. Senha legada em texto puro é migrada após validação; históricos antigos são apagados nesse momento. O banco/Redis/dumps antigos podem ainda conter texto puro: proteja-os e considere reset obrigatório. A autenticação legada não possui um rate limit distribuído robusto; implemente-o antes de exposição pública e dimensione o custo do hash.
+- Os filtros de logs existentes ocultam comandos de senha reconhecidos; audite também logs do proxy, plugins externos, monitoramento e backups. Tráfego do Minecraft 1.8 offline e Redis podem não ter criptografia; utilize rede isolada e regras de firewall.
+- As consultas SQL são parametrizadas e a regex MongoDB é escapada para buscas literais. Redis usa SCAN e não permite mais flush global por essa API. Os caches legados ainda têm limitações de consistência e algumas operações não atômicas.
+- Nunca publique as portas dos backends, MongoDB ou Redis. Configure autenticação no proxy, forwarding e proteção de acesso direto. Não execute JARs fornecidos por terceiros em servidor público sem auditoria; os binários não foram analisados integralmente.
+
+A revisão é uma melhoria pontual e não constitui auditoria de segurança completa ou garantia de ausência de vulnerabilidades. A versão antiga de Minecraft e dependências customizadas exigem isolamento, atualização quando possível e testes de carga/segurança.

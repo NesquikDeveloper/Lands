@@ -1,0 +1,7 @@
+name: Aquatic
+author: Cássio Martim
+version: 0.0.1
+main: com.minecraft.lands.arcade.aquatic.Aquatic
+depend:
+  - Core
+  - SlimeWorldManager

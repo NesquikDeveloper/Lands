@@ -1,0 +1,7 @@
+name: duels
+version: 0.0.1
+author: Cássio Martim
+main: com.minecraft.lands.arcade.duels.Duels
+depend:
+  - Core
+  - SlimeWorldManager

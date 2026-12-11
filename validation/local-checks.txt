@@ -1,0 +1,10 @@
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+Note: platform/core/src/main/java/com/minecraft/lands/core/backend/database/jdbc/JdbcDocumentStore.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+3 warnings
+PASS: javac --release 8 (password hasher, repository interfaces, settings, JDBC implementation; Gson from supplied Bungee jar)
+PASS: salted hashes, password verification, wrong/empty passwords, legacy comparison, repository key, nested numeric field and immutable id guard
+PASS: SQLite schema/SQL statements/revision guard/reopen via Python sqlite3 (not Java JDBC integration).
+NOT RUN: Gradle build, JUnit integration, live database services, Minecraft runtime. Gradle distribution download failed: UnknownHostException services.gradle.org.

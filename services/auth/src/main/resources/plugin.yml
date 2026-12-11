@@ -1,0 +1,6 @@
+name: Auth
+author: Cássio Martim
+version: 0.0.1
+main: com.minecraft.lands.auth.Auth
+depend:
+  - Core

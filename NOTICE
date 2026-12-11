@@ -1,0 +1,7 @@
+LandsMC / Lands Inc. — modified community source archive
+Original source attribution: Lands Inc.; Cássio Martim (original plugin descriptors).
+Supplied archive label: LandsMC SRC (by NesquikDeveloper). This label is retained as provenance, not independently verified authorship.
+
+This distribution is a modified version of the original project. The maintainer of this revision does not claim to have created the original LandsMC code, assets, or server network. Changes concern organization, maintenance, database adapters, selected security improvements, tests and documentation. Changes are marked in affected source files and described in CHANGELOG.md.
+
+The original Apache License 2.0 in LICENSE is retained. New changes are distributed under Apache-2.0, subject to the rights of the original licensors. No affiliation with or endorsement by Lands Inc., Mojang, Microsoft, Spigot or BungeeCord is implied. Names and third-party binaries are subject to their own rights. The bundled jars were supplied by the user and their redistribution permissions have not been independently verified; review or replace them before publishing a public repository.
