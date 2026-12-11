@@ -2,7 +2,7 @@
 
 **English** · [Português](docs/i18n/README.pt-BR.md) · [Español](docs/i18n/README.es.md) · [Français](docs/i18n/README.fr.md) · [Deutsch](docs/i18n/README.de.md) · [中文](docs/i18n/README.zh-CN.md)
 
-A maintained revision of the supplied LandsMC Minecraft 1.8.8-era network source. This is **not an original creation by the revision maintainer**. Original attribution: Lands Inc. and Cássio Martim (plugin metadata); archive label: NesquikDeveloper. See [NOTICE](NOTICE), [LICENSE](LICENSE) (Apache-2.0) and [CHANGELOG](CHANGELOG.md).
+A maintained revision of the supplied LandsMC Minecraft 1.8.8-era network source. This is **not an original creation by the revision maintainer**. Original attribution: Lands Inc. and Cássio Martim (plugin metadata). See [NOTICE](NOTICE), [LICENSE](LICENSE) (Apache-2.0) and [CHANGELOG](CHANGELOG.md).
 
 ## Repository
 
